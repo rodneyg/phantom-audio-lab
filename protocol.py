@@ -56,6 +56,8 @@ class Sequence:
         self.last = None
 
     def accept(self, sequence):
+        if type(sequence) is not int or not 0 <= sequence <= MASK:
+            raise ValueError('Sequence must be uint32')
         delta = 1 if self.last is None else (sequence - self.last) & MASK
         if delta == 0 or delta >= 0x80000000:
             return None
