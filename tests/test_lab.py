@@ -48,6 +48,11 @@ class ProtocolTests(unittest.TestCase):
         self.assertEqual([state.accept(n) for n in [MASK - 1, MASK, 0, 2, 2, 1, 3]],
                          [0, 0, 0, 1, None, None, 0])
 
+    def test_sequence_rejects_values_outside_uint32(self):
+        for number in [-1, MASK + 1, True, 1.5, '1']:
+            with self.subTest(number=number), self.assertRaisesRegex(ValueError, 'Sequence must be uint32'):
+                Sequence().accept(number)
+
     def test_cli_bounds(self):
         for value in ['0', '-1', 'nan', 'inf']:
             with self.assertRaises(argparse.ArgumentTypeError):
