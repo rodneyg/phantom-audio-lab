@@ -94,3 +94,15 @@ The receiver listens only on `127.0.0.1`, with port `8799` as the default. Trans
 The [release manifest](https://github.com/rodneyg/phantom-audio-lab/blob/ac4c4dda896c4168dc8b20d1261fa691d8dba3aa/RELEASE_MANIFEST.json) lists the files and checksums for the reviewed source snapshot at that commit. Later changes are in the [commit history](https://github.com/rodneyg/phantom-audio-lab/commits/main/).
 
 [MIT license](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Contributing](CONTRIBUTING.md).
+
+## Status
+
+<!-- STATUS:START -->
+Pull requests follow the PR standard (rules/PR_STANDARD_RULE.md in agent-queue).
+<!-- STATUS:END -->
+
+## What's new
+
+<!-- WHATS-NEW:START -->
+- 2026-12-04 ci(pr-standard): adopt the shared PR standard and README blocks
+<!-- WHATS-NEW:END -->
